@@ -1,4 +1,4 @@
-# 🔧 Dispositivos Programables — ESP32-S3
+# 🔧 MedEmbedded-ESP32 — Dispositivos médicos embebidos
 
 ![ESP32-S3](https://img.shields.io/badge/ESP32--S3-E7352C?style=flat&logo=espressif&logoColor=white) ![Arduino C++](https://img.shields.io/badge/Arduino%20C++-00979D?style=flat&logo=arduino&logoColor=white) ![FreeRTOS](https://img.shields.io/badge/FreeRTOS-1E8C3E?style=flat&logo=freertos&logoColor=white) ![LabVIEW](https://img.shields.io/badge/LabVIEW-FFDB00?style=flat&logo=labview&logoColor=white)
 
